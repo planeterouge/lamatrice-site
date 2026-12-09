@@ -41,7 +41,7 @@
 "Zone jeunes": "Youth zone",
 "Food trucks au bord de l’eau": "Food trucks by the water",
 "[ Le festival ]": "[ The festival ]",
-"Six zones, un seul fil": "Six zones, one thread",
+"Dix zones, un seul fil": "Ten zones, one thread",
 "Du 27 au 29 août 2027, LA MATRICE transforme les berges du Rhône en un parcours festif : une boucle piétonne d’environ 1.7 km sur les deux rives, du pont de Sous-Terre au pont de la Coulouvrenière. Sa voie principale : le": "From 27 to 29 August 2027, LA MATRICE turns the banks of the Rhône into a festive trail: a pedestrian loop of about 1.7 km on both banks, from the Pont de Sous-Terre to the Pont de la Coulouvrenière. Its main artery: the",
 "quai du Seujet": "Quai du Seujet",
 ", fermé à la circulation et rendu aux piétons le temps du festival, qui relie deux scènes gratuites en plein air et trois salles emblématiques de Genève.": ", closed to traffic and handed back to pedestrians for the festival, linking two free open-air stages and three of Geneva’s iconic venues.",
