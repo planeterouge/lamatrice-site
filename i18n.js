@@ -26,7 +26,7 @@
 "la Ville de Genève et de la Fondation SUISA": "the City of Geneva and the SUISA Foundation",
 "Logo Fondation SUISA": "SUISA Foundation logo",
 "Entrée principale": "Main entrance",
-"zone jeunes, activités variées": "youth zone, various activities",
+"Zone jeunes, activités variées": "Youth zone, various activities",
 "Volontaires · gratuit": "Volontaires · free",
 "Concerts et clubbing en salle payant": "Indoor concerts and clubbing · paid",
 "Ville de Genève · Fondation SUISA": "City of Geneva · SUISA Foundation",
