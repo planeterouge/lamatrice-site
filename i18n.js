@@ -26,6 +26,8 @@
 "la Ville de Genève et de la Fondation SUISA": "the City of Geneva and the SUISA Foundation",
 "Logo Fondation SUISA": "SUISA Foundation logo",
 "Entrée principale": "Main entrance",
+"Écoquartier de la Jonction": "Jonction eco-district",
+"Tournoi de foot · à 5 min à pied": "Football tournament · 5 min walk",
 "Scène plein air": "Open-air stage",
 "Concerts et clubbing en salle payant · à 5 min à pied": "Indoor concerts and clubbing · paid · 5 min walk",
 "Zone jeunes, activités variées": "Youth zone, various activities",
