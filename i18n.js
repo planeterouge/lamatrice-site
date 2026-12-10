@@ -57,6 +57,8 @@
 ": plein air gratuit ·": ": free open air ·",
 "noir": "black",
 ": salles payantes.": ": paid venues.",
+"Fond de plan SITG ·": "Base map SITG ·",
+": salles payantes": ": paid venues",
 "[ La voie principale · quai du Seujet ]": "[ The main artery · Quai du Seujet ]",
 "Le cœur du festival : le quai du Seujet, fermé aux voitures et rendu aux piétons, avec food trucks et bars tout du long, du pont de Sous-Terre au barrage. C’est par là qu’on arrive, qu’on se retrouve et qu’on passe d’une scène à l’autre.": "The heart of the festival: the Quai du Seujet, closed to cars and handed back to pedestrians, lined with food trucks and bars from the Pont de Sous-Terre to the dam. It’s where you arrive, where you meet up, and how you get from one stage to the next.",
 "[ La boucle ]": "[ The loop ]",
