@@ -1,12 +1,12 @@
 /* ESSAI — style affiche Y2K (Primad / All Points East / Les Ardentes) */
 :root{
-  --rouge:#e5312b; --rose:#f4b3cd; --rose-pale:#f9d9e6; --creme:#fbf4d2; --anis:#9ccf4a; --nuit:#170b0d;
+  --rouge:#e5312b; --rose:#f4b3cd; --rose-pale:#f9d9e6; --creme:#fff7fa; --anis:#9ccf4a; --nuit:#170b0d;
   --orange:var(--rouge); --orange-deep:#c41f1a; --mint:var(--creme); --ink:var(--nuit);
   --stone:#6d474e; --fog:#f0cbd8; --line:rgba(244,179,205,.35);
   --brush:Knewave, "Arial Black", sans-serif;
   --slab:"Zilla Slab", Rockwell, Georgia, serif;
-  --hdt-red:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2722%27%20height%3D%2722%27%20viewBox%3D%270%200%208%208%27%3E%3Crect%20width%3D%278%27%20height%3D%278%27%20fill%3D%27%23fbf4d2%27/%3E%3Cpath%20fill%3D%27%23e5312b%27%20d%3D%27M0%200H4V4H0ZM4%204L8%200V2L6%204ZM0%208L4%204H2L0%206Z%27/%3E%3C/svg%3E");
-  --hdt-pink:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2722%27%20height%3D%2722%27%20viewBox%3D%270%200%208%208%27%3E%3Crect%20width%3D%278%27%20height%3D%278%27%20fill%3D%27%23fbf4d2%27/%3E%3Cpath%20fill%3D%27%23f4b3cd%27%20d%3D%27M0%200H4V4H0ZM4%204L8%200V2L6%204ZM0%208L4%204H2L0%206Z%27/%3E%3C/svg%3E");
+  --hdt-red:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2722%27%20height%3D%2722%27%20viewBox%3D%270%200%208%208%27%3E%3Crect%20width%3D%278%27%20height%3D%278%27%20fill%3D%27%23fff7fa%27/%3E%3Cpath%20fill%3D%27%23e5312b%27%20d%3D%27M0%200H4V4H0ZM4%204L8%200V2L6%204ZM0%208L4%204H2L0%206Z%27/%3E%3C/svg%3E");
+  --hdt-pink:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2722%27%20height%3D%2722%27%20viewBox%3D%270%200%208%208%27%3E%3Crect%20width%3D%278%27%20height%3D%278%27%20fill%3D%27%23fff7fa%27/%3E%3Cpath%20fill%3D%27%23f4b3cd%27%20d%3D%27M0%200H4V4H0ZM4%204L8%200V2L6%204ZM0%208L4%204H2L0%206Z%27/%3E%3C/svg%3E");
   --hdt-dark:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2722%27%20height%3D%2722%27%20viewBox%3D%270%200%208%208%27%3E%3Crect%20width%3D%278%27%20height%3D%278%27%20fill%3D%27%23170b0d%27/%3E%3Cpath%20fill%3D%27%23e5312b%27%20d%3D%27M0%200H4V4H0ZM4%204L8%200V2L6%204ZM0%208L4%204H2L0%206Z%27/%3E%3C/svg%3E");
   --stars-pink:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2734%27%20height%3D%2734%27%20viewBox%3D%270%200%2034%2034%27%3E%3Cpath%20transform%3D%27translate%285%205%29%27%20fill%3D%27%23f4b3cd%27%20d%3D%27M12%201.5l2.9%206.6%207.1.6-5.4%204.7%201.6%207-6.2-3.7-6.2%203.7%201.6-7L2%208.7l7.1-.6z%27/%3E%3C/svg%3E");
   --stars-red:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2734%27%20height%3D%2734%27%20viewBox%3D%270%200%2034%2034%27%3E%3Cpath%20transform%3D%27translate%285%205%29%27%20fill%3D%27%23e5312b%27%20d%3D%27M12%201.5l2.9%206.6%207.1.6-5.4%204.7%201.6%207-6.2-3.7-6.2%203.7%201.6-7L2%208.7l7.1-.6z%27/%3E%3C/svg%3E");
@@ -142,3 +142,28 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:44px;bac
 .map-row .script{font-size:clamp(28px,3.2vw,44px)!important}
 .map-row .script{margin-bottom:22px}
 @media (max-width:600px){.ps-top{font-size:12px;letter-spacing:.08em}.ps-top span[aria-hidden]{display:none}.ps-lineup br{display:none}}
+
+/* ===== Fonds noir / rouge (plus de fond clair) ===== */
+body{background:var(--nuit)}
+.poster,.band.mint,#planete-rouge,#contact{
+  --mint:#170b0d; --ink:#fff7fa; --nuit:#fff7fa; --stone:#e9c9d3; --fog:#e9c9d3; --line:rgba(244,179,205,.35);
+  background:#170b0d!important; color:#fff7fa}
+.poster::after,.hdt-top::after,#public.hdt-top::after,#partenaires.hdt-top::after{background-image:var(--hdt-dark)!important}
+.poster .ps-cols{border-top-color:var(--rose)}
+.ps-fleur .photo{background:#170b0d}
+.ps-title .s{color:var(--rose)}
+.route .stop circle[fill="#0e0e0e"]{fill:#f4b3cd}
+.route text{fill:#fff7fa}.route text.sub{fill:#e9c9d3}
+.block{border-top-color:var(--rose)}
+.bar{background:#f4b3cd}
+.bar-labels span,.chart-note{color:#e9c9d3}
+.pr-stats div,.people div{border-top-color:var(--rose)}
+#planete-rouge .script,#contact .script{color:var(--rose)!important}
+#contact .h2{color:var(--rouge)}
+.mail button{border-color:var(--rose);color:var(--rose)}
+/* Sobriété en rouge */
+#sobriete{--mint:#e5312b;--ink:#fff7fa;--stone:#fff7fa;background:#e5312b!important;color:#fff7fa}
+#sobriete .script{color:#170b0d!important}
+#sobriete .sob-grid h3{color:#170b0d}
+#sobriete .sob-grid div{border-top-color:#170b0d}
+#sobriete .sob-photo figcaption{background:#170b0d}
