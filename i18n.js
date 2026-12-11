@@ -19,6 +19,8 @@
 "Foule dense devant une scène en plein air": "Dense crowd in front of an open-air stage",
 "Terrasse de nuit sous des voiles, guirlandes lumineuses et palmiers": "Night terrace under sails, string lights and palm trees",
 "Public souriant entre les rangées de fauteuils rouges d’une salle": "Smiling audience between rows of red seats in a venue",
+"[ concerts / genève / été ]": "[ concerts / geneva / summer ]",
+"Clubbing jusqu’à 6h": "Clubbing until 6 am",
 "Navigation principale": "Main navigation",
 "Retour en haut": "Back to top",
 "Le festival": "The festival",
