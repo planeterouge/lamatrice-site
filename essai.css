@@ -167,3 +167,11 @@ body{background:var(--nuit)}
 #sobriete .sob-grid h3{color:#170b0d}
 #sobriete .sob-grid div{border-top-color:#170b0d}
 #sobriete .sob-photo figcaption{background:#170b0d}
+
+/* ===== Plus d'écriture manuscrite : slab gras italique, bien droit ===== */
+:root{--brush:"Zilla Slab", Rockwell, Georgia, serif}
+.script,.ps-pres,.ps-logos span,.marquee span{font-family:var(--brush)!important;font-weight:700;font-style:italic;transform:none!important;letter-spacing:-.01em}
+.ps-pres{font-size:clamp(26px,3vw,40px)}
+.band .script,.esprit .script,#contact .script{line-height:1.1}
+/* Tout droit : plus d'éléments penchés */
+.ps-date,.ps-fleur .badge,.gallery figure,.gallery figure:nth-child(even){transform:none!important}
