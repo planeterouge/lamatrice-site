@@ -136,10 +136,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:80;bac
 footer{background:var(--nuit);position:relative;padding-top:44px}
 footer::before{content:"";position:absolute;left:0;right:0;top:0;height:44px;background:var(--hdt-dark) repeat-x top left/22px 22px}
 @media (prefers-reduced-motion:reduce){.ps-fleur .petals,.ps-fleur .photo,.ps-star{animation:none}}
-/* Le pinceau est plus massif que l'ancienne écriture : tailles réduites hors hero */
-.band .script,.esprit .script,#contact .script{font-size:clamp(28px,3.4vw,50px)!important;line-height:1.15;display:block;margin-bottom:12px}
-.band .h2 + .script,.band .script[style*="110px"]{margin-top:8px}
-.map-row .script{font-size:clamp(28px,3.2vw,44px)!important}
 .map-row .script{margin-bottom:22px}
 @media (max-width:600px){.ps-top{font-size:12px;letter-spacing:.08em}.ps-top span[aria-hidden]{display:none}.ps-lineup br{display:none}}
 
@@ -175,3 +171,12 @@ body{background:var(--nuit)}
 .band .script,.esprit .script,#contact .script{line-height:1.1}
 /* Tout droit : plus d'éléments penchés */
 .ps-date,.ps-fleur .badge,.gallery figure,.gallery figure:nth-child(even){transform:none!important}
+
+/* ===== Écriture attachée de la version couverture (Pinyon Script), droite ===== */
+:root{--brush:"Pinyon Script", "Brush Script MT", cursive}
+.script,.ps-pres,.ps-logos span{font-family:var(--brush)!important;font-weight:400!important;font-style:normal!important;transform:none!important;letter-spacing:0}
+.marquee span{font-family:var(--display)!important;font-style:normal!important;font-weight:400;text-transform:uppercase}
+.ps-pres{font-size:clamp(40px,5vw,68px)!important;line-height:1}
+.ps-logos span{font-size:32px}
+.band .script,.esprit .script,#contact .script{line-height:1.05}
+.ps-pres{margin-bottom:14px}
